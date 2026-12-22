@@ -55,8 +55,7 @@ The following screenshots demonstrate the program's execution and testing result
 ![Test Results](docs/labtests.png)
 
 ### UML Diagram
-
-![UML Diagram](docs/classes(1).png)
+<img width="2550" height="780" alt="classes (1)" src="https://github.com/user-attachments/assets/9964cbdb-5265-467e-a9cb-1b6d069d8656" />
 
 ## 5. Questions and Answers
 
