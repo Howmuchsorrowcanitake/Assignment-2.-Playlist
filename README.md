@@ -9,7 +9,7 @@ This project is a  Playlist Management System which allows users to create playl
 
 The UML class diagram illustrates the structure of the three main classes, their attributes, methods, and relationships.
 
-![UML Class Diagram](docs/classes.png)
+![UML Class Diagram](docs/classes(1).png)
 
 ## 3. How to Compile and Run
 
